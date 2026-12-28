@@ -3,9 +3,7 @@
 
 **Name:** Musah Harizalla Bansua  
 **Student ID:** 22461802  
-**Repository:** https://github.com/YOUR-GITHUB-USERNAME/dcit201-assignment2-php-22461802
-
-> Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username after creating the public repository.
+**Repository:** https://github.com/harizallamusah-ai/dcit201-assignment2-php-22461802
 
 ## Requirements
 
