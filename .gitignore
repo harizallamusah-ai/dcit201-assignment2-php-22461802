@@ -1,0 +1,10 @@
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
