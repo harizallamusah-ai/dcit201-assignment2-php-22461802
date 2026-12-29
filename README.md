@@ -152,8 +152,8 @@ MARKDOWN REPORT
 **Records:** 3
 Generated on 2026-12-28
 
-Saved CSV: [path to q4-abstraction/output/student_scores.csv]
-Saved Markdown: [path to q4-abstraction/output/student_scores.md]
+Saved CSV: q4-abstraction/output/student_scores.csv
+Saved Markdown: q4-abstraction/output/student_scores.md
 
 Testing abstract class:
 Caught: Cannot instantiate abstract class ReportExporter
@@ -177,8 +177,6 @@ The `formatHeader()` and `formatRow()` methods are abstract because different ex
 
 I used ChatGPT to help prepare an initial version of the PHP code, explain OOP concepts, clarify the assignment requirements and understand possible error messages. I reviewed and tested the code, and I am responsible for understanding and demonstrating the submitted work.
 
-## Git commit record
-
 The repository should contain at least five commits. Suggested commit sequence:
 
 1. `Initial commit: add assignment structure and README`
@@ -187,4 +185,3 @@ The repository should contain at least five commits. Suggested commit sequence:
 4. `Q3: implement polymorphic payment methods`
 5. `Q4: implement report exporters and output files`
 6. `README: add test outputs and OOP explanations`
-
